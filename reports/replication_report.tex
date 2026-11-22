@@ -1,22 +1,41 @@
-\documentclass[10pt]{article}
-\usepackage[letterpaper,left=1.15in,right=1.15in,top=1in,bottom=1in]{geometry}
-\usepackage{newtxtext,newtxmath}
+\documentclass{article}
+
+% Official NeurIPS 2019 style, unmodified.
+% Preprint mode shows the author block without claiming conference acceptance.
+\PassOptionsToPackage{numbers, compress}{natbib}
+\usepackage[preprint]{neurips_2019}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
 \usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{nicefrac}
+\usepackage{microtype}
 \usepackage{graphicx}
 \usepackage{amsmath}
-\usepackage[hidelinks]{hyperref}
-\usepackage{caption}
 \graphicspath{{figures/}{../artifacts/analysis/}}
-\captionsetup{font=small,labelfont=bf}
-\setlength{\parskip}{2pt}
 
-\title{\vspace{-1.4em}\bf Price Images as a Representation:\\ Replicating and Stress-Testing a CNN for 20-Day Return Prediction}
-\author{PENG You \quad MSDM5054 Final Project}
-\date{}
+\title{Price Images as a Representation:\\
+Replicating and Stress-Testing a CNN for 20-Day Return Prediction}
+
+% Author information follows 5054_project.pdf, excluding JIANG Xiaoyu.
+\author{%
+  PENG You \\
+  HKUST \\
+  \texttt{ypengck@connect.ust.hk} \\
+  \And
+  TAN Qile \\
+  HKUST \\
+  \texttt{qtanal@connect.ust.hk} \\
+  \And
+  ZHAO Yipeng \\
+  HKUST \\
+  \texttt{yzhaoin@connect.ust.hk} \\
+}
 
 \begin{document}
 \maketitle
-\vspace{-1.6em}
 
 \begin{abstract}
 \noindent
